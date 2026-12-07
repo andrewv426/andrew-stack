@@ -1,0 +1,4 @@
+interface:
+  display_name: "Andrew Research Writing"
+  short_description: "Academic paper writing, figures, and page-limit edits in Andrew's style"
+  default_prompt: "Use $andrew-research-writing to improve my paper's structure, flow, and section writing quality."

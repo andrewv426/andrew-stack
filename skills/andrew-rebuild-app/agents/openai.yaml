@@ -1,0 +1,4 @@
+interface:
+  display_name: "Andrew Rebuild App"
+  short_description: "Rebuild and relaunch the app under test"
+  default_prompt: "/andrew-rebuild-app"
